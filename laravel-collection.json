@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "Laravel Restaurant API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET All Restaurants",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/api/restaurants"
+      }
+    },
+    {
+      "name": "GET Restaurant by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/api/restaurants/1"
+      }
+    },
+    {
+      "name": "POST Create Restaurant",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8000/api/restaurants",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Ресторан Київ\", \"address\": \"вул. Хрещатик 1\", \"phone\": \"+380501234567\", \"email\": \"kyiv@restaurant.com\"}"
+        }
+      }
+    },
+    {
+      "name": "PATCH Update Restaurant",
+      "request": {
+        "method": "PATCH",
+        "url": "http://localhost:8000/api/restaurants/1",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Ресторан Львів\"}"
+        }
+      }
+    },
+    {
+      "name": "DELETE Restaurant",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8000/api/restaurants/1"
+      }
+    }
+  ]
+}
